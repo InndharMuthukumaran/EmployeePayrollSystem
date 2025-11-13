@@ -1,0 +1,39 @@
+
+---
+
+## ⚙️ **.gitignore**
+```gitignore
+# Maven target directory
+target/
+
+# Logs
+*.log
+
+# IntelliJ IDEA / Eclipse / VSCode project files
+.idea/
+.vscode/
+*.iml
+*.classpath
+*.project
+*.settings/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Node modules (if any frontend uses npm)
+node_modules/
+
+# Build artifacts
+dist/
+out/
+
+# Environment and credentials
+*.env
+application-*.properties
